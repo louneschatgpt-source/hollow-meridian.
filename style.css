@@ -1,0 +1,28 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:#05070a;color:#d9d2c0;font:16px Georgia,serif;overflow:hidden}
+[hidden]{display:none!important}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none}
+.screen{position:fixed;inset:0;overflow:auto;display:flex;flex-direction:column;align-items:center;gap:12px;padding:6vh 24px 40px;
+  background:radial-gradient(circle at 50% 20%,#1a2433,#05070a 70%)}
+.screen>*{width:100%;max-width:340px;text-align:center;flex-shrink:0}
+h1{letter-spacing:.3em;font-weight:400;margin:0;color:#e8c98a;text-shadow:0 0 30px #c8923f66}
+h2{letter-spacing:.5em;font-size:40px;margin:0}
+.sub{font-style:italic;opacity:.7;margin:0}
+button,input{font:inherit;color:inherit;background:#121a25;border:1px solid #6d5a37;border-radius:8px;padding:12px;min-height:46px}
+button:active{background:#3a2f1c}
+.quiet{opacity:.6}
+.row{display:flex;gap:8px;margin:6px 0}.row input{flex:1;min-width:0;text-transform:uppercase}
+#top{position:fixed;top:max(8px,env(safe-area-inset-top));left:8px;right:8px;display:flex;gap:6px;align-items:center;font-size:13px}
+#top button{padding:6px 10px;min-height:40px}#role{flex:1;color:#e8c98a}#ping{opacity:.5}
+#stick{position:fixed;left:22px;bottom:34px;width:128px;height:128px;border-radius:50%;border:1px solid #e8c98a55;touch-action:none}
+#knob{position:absolute;left:39px;top:39px;width:50px;height:50px;border-radius:50%;background:#e8c98a55;pointer-events:none}
+#act{position:fixed;right:28px;bottom:56px;width:84px;height:84px;border-radius:50%;font-size:32px}
+#story{position:fixed;left:16px;right:16px;bottom:180px;text-align:center;font-style:italic;text-shadow:0 0 8px #000;pointer-events:none}
+#toast{position:fixed;left:16px;right:16px;top:64px;text-align:center;color:#e8c98a;text-shadow:0 0 8px #000;pointer-events:none;z-index:5}
+#paused{position:fixed;inset:0;background:#000c;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-align:center;padding:24px}
+#modal{position:fixed;inset:0;background:#000b;display:flex;align-items:center;justify-content:center;z-index:4;padding:16px}
+#box{background:#0d131c;border:1px solid #6d5a37;border-radius:12px;padding:16px;width:100%;max-width:340px;max-height:85vh;overflow:auto;display:flex;flex-direction:column;gap:10px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.grid figure{margin:0}.grid svg{width:100%;max-width:54px}
+.dials{display:flex;gap:8px;justify-content:center}.dials button{width:60px;font-size:24px}
+#log{max-height:35vh;overflow:auto;text-align:left}

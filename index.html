@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Hollow Meridian</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="view"></canvas>
+
+<section id="menu" class="screen">
+  <h1>HOLLOW<br>MERIDIAN</h1>
+  <p class="sub">Two players. Two perspectives. One shared mystery.</p>
+  <input id="name" placeholder="Your name" maxlength="18" autocomplete="off">
+  <button data-send="create">Create private room</button>
+  <div class="row"><input id="code" placeholder="CODE" maxlength="5" autocapitalize="characters" autocomplete="off"><button id="join">Join</button></div>
+  <button data-send="match">Find a partner</button>
+  <p id="queued" hidden>Searching for a second wanderer…</p>
+  <details><summary>Profile and friends</summary>
+    <div id="profile"></div>
+    <div class="row"><input id="friendId" placeholder="Friend code" maxlength="8" autocomplete="off"><button id="addFriend">Add</button></div>
+    <div id="friends"></div>
+  </details>
+</section>
+
+<section id="lobby" class="screen" hidden>
+  <p class="sub">Invitation code</p>
+  <h2 id="roomCode"></h2>
+  <div id="seats"></div>
+  <button data-send="swap">Swap roles</button>
+  <button id="start" data-send="start">Enter the observatory</button>
+  <div id="inviteList"></div>
+  <button data-send="leave" class="quiet">Leave room</button>
+</section>
+
+<div id="hud" hidden>
+  <div id="top"><span id="role"></span><span id="ping"></span><button id="journalBtn">Journal</button><button id="chatBtn">Chat</button><button data-send="hint" id="hintBtn">Hint</button></div>
+  <div id="stick"><div id="knob"></div></div>
+  <button id="act">✋</button>
+  <div id="story"></div>
+  <div id="paused" hidden>Your partner's lantern has gone out.<br><small>The world is waiting for them.</small><button data-send="leave">Leave</button></div>
+</div>
+<div id="toast"></div>
+<div id="modal" hidden><div id="box"></div></div>
+<script src="world.js"></script>
+<script src="app.js"></script>
+</body></html>
